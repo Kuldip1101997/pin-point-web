@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+  /* font-family: 'Roboto', sans-serif; */
+
+
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
+  -ms-overflow-style: none;
+
+}
+
+body::-webkit-scrollbar {
+  display: none !important;
+}
+
+.Poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+.Roboto {
+  font-family: 'Roboto', sans-serif;
+}
+
+.react-multiple-carousel__arrow--right {
+  right: calc(0%) !important;
+  background: black !important;
+
+}
+
+.react-multiple-carousel__arrow::before {
+  color: white !important;
+}
+
+.react-multiple-carousel__arrow--left {
+  left: calc(0%) !important;
+  background: black !important;
+}
+
+.slider {
+  /* margin: 0 20px; */
+  overflow: "hidden";
+  /* padding: 0px; */
+}
+
+.slider img {
+  width: 100%;
+  /* border-radius: 10px; */
+}
+
+.sliders img {
+  width: 95%;
+  overflow: "hidden";
+
+}
+
+.custom-dot-list-style button {
+  border: none;
+  background: rgb(255, 68, 68);
+}
+
+.react-multi-carousel-dot.react-multi-carousel-dot--active button {
+  background: rgb(255, 68, 68) !important;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+}
+
+@layer utilities {
+  @variants responsive {
+
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+    }
+  }
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: #3498db;
+  color: #fff;
+  text-align: center;
+  line-height: 200px;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.slid {
+  transform: translateX(200px);
+}
+
+/* input[type="date"]::-webkit-calendar-picker-indicator {
+  color:white !important;
+  background-color: rgb(127 29 29 / var(--tw-border-opacity)) !important;
+  border-radius:2px !important;
+} */
